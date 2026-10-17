@@ -2,9 +2,9 @@
 <br/>
 
 <h2 align="center">Skills</h2>
-<section align="center">
+<p align="center">
     <img src="https://skillicons.dev/icons?i=cpp,c,docker,linux,react,androidstudio,python,lua,sqlite,neovim"/>
-</section>
+</p>
 <br/>
 
 <h2 align="center">About me</h2>
